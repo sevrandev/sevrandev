@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./sevran-banner.png" width="100%" alt="SEVRAN Banner">
+</p>
 SEVRAN
 
   SOFTWARE DEVELOPER
