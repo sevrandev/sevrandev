@@ -1,9 +1,17 @@
 SEVRAN
-Software Developer
-I'm a developer interested in building software and working on web-based projects.
+
+  SOFTWARE DEVELOPER
+  
+  Building ideas into functional software.
+
+
+  
+  
+
+
 About
-I work on personal projects and explore different areas of software development, mainly web technologies and backend development.
-My current work includes PHP, JavaScript, HTML and CSS.
+I'm a software developer interested in building practical software and exploring modern web technologies.
+I focus on clean code, useful solutions, and continuous improvement.
 Technologies
 
 PHP
@@ -12,10 +20,14 @@ HTML
 CSS
 Git
 
-Projects
+Featured Project
 SARAF PRO
-A market information platform that displays financial data and provides calculation tools.
-Contact
+A market information platform focused on displaying financial data and providing calculation tools.
+Connect
+
 GitHub: @sevrandev
 
-© 2026 SEVRAN
+
+
+  SEVRAN © 2026
+
