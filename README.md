@@ -33,4 +33,12 @@ GitHub: @sevrandev
 
 
   SEVRAN © 2026
+  ---
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sevrandev&show_icons=true&theme=transparent&hide_border=true&title_color=C0C0C0&icon_color=C0C0C0&text_color=AAAAAA" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sevrandev&layout=compact&theme=transparent&hide_border=true&title_color=C0C0C0&text_color=AAAAAA" height="165">
+</p>
 
