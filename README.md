@@ -58,6 +58,24 @@ I enjoy working with different programming languages and tools, learning new con
 
 ---
 
+<h2 align="center">⚡ Skills & Technologies</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,php,mysql,react,nodejs,nextjs,mongodb,wordpress,git,github&perline=7" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts&perline=7" />
+</p>
+
+<p align="center">
+  <b>Currently Learning:</b> TypeScript
+</p>
+
+<p align="center">
+  <b>Core Focus:</b> Full-Stack Development · Web Applications · API Development
+</p>
+
 ## Connect With Me
 
 <p align="center">
