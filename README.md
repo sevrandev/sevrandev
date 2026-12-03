@@ -1,3 +1,4 @@
+
 ![SEVRAN Banner](./sevran-banner.png)
 
 <h1 align="center">SEVRAN</h1>
@@ -31,7 +32,7 @@ I enjoy working with different programming languages and tools, learning new con
   <img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP"/>
   <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
   <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java"/>
-  <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++"/>
   <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="SQL"/>
   <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
@@ -43,8 +44,16 @@ I enjoy working with different programming languages and tools, learning new con
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sevrandev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C0C0C0&text_color=FFFFFF&icon_color=C0C0C0&include_all_commits=true" height="180" alt="GitHub Statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sevrandev&layout=compact&hide_border=true&bg_color=0D1117&title_color=C0C0C0&text_color=FFFFFF" height="180" alt="Most Used Languages"/>
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=sevrandev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C0C0C0&text_color=FFFFFF&icon_color=C0C0C0"
+    height="180"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=sevrandev&layout=compact&hide_border=true&bg_color=0D1117&title_color=C0C0C0&text_color=FFFFFF"
+    height="180"
+    alt="Most Used Languages"
+  />
 </p>
 
 ---
