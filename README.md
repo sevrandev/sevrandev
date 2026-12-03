@@ -1,52 +1,66 @@
+![SEVRAN Banner](./sevran-banner.png)
+
+<h1 align="center">SEVRAN</h1>
+
+<h3 align="center">SOFTWARE DEVELOPER</h3>
+
 <p align="center">
-  <img src="./sevran-banner.png" width="100%" alt="SEVRAN Banner">
+  <strong>CODE · DEVELOP · INNOVATE</strong>
 </p>
-SEVRAN
 
-  SOFTWARE DEVELOPER
-  
-  Building ideas into functional software.
+<p align="center">
+  Turning ideas into practical software solutions.
+</p>
 
+---
 
-  
-  
+## About Me
 
+I'm Sevran, a software developer interested in building software, exploring technologies, and continuously improving my development skills.
 
-About
-I'm a software developer interested in building practical software and exploring modern web technologies.
-I focus on clean code, useful solutions, and continuous improvement.
-Technologies
+I enjoy working with different programming languages and tools, learning new concepts, and turning ideas into functional projects.
 
-PHP
-JavaScript
-HTML
-CSS
-Git
+---
 
-Featured Project
-SARAF PRO
-A market information platform focused on displaying financial data and providing calculation tools.
-Connect
+## Technologies & Tools
 
-GitHub: @sevrandev
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP"/>
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
+  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java"/>
+  <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++"/>
+  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code"/>
+</p>
 
-
-
-  SEVRAN © 2026
-  ---
+---
 
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sevrandev&show_icons=true&theme=transparent&hide_border=true&title_color=C0C0C0&icon_color=C0C0C0&text_color=AAAAAA" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sevrandev&layout=compact&theme=transparent&hide_border=true&title_color=C0C0C0&text_color=AAAAAA" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=sevrandev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C0C0C0&text_color=FFFFFF&icon_color=C0C0C0&include_all_commits=true" height="180" alt="GitHub Statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sevrandev&layout=compact&hide_border=true&bg_color=0D1117&title_color=C0C0C0&text_color=FFFFFF" height="180" alt="Most Used Languages"/>
 </p>
 
-Technologies & Tools
+---
 
-  
+## Connect With Me
 
+<p align="center">
+  <a href="https://github.com/sevrandev">
+    <img src="https://img.shields.io/badge/GitHub-SEVRAN-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  </a>
+</p>
 
-  SEVRAN · SOFTWARE DEVELOPER
+<p align="center">
+  <strong>CODE · DEVELOP · INNOVATE</strong>
+</p>
 
-
+<p align="center">
+  © SEVRAN — Software Developer
+</p>
