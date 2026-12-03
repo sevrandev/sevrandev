@@ -1,16 +1,21 @@
-## Hi there 👋
+SEVRAN
+Software Developer
+I'm a developer interested in building software and working on web-based projects.
+About
+I work on personal projects and explore different areas of software development, mainly web technologies and backend development.
+My current work includes PHP, JavaScript, HTML and CSS.
+Technologies
 
-<!--
-**sevrandev/sevrandev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PHP
+JavaScript
+HTML
+CSS
+Git
 
-Here are some ideas to get you started:
+Projects
+SARAF PRO
+A market information platform that displays financial data and provides calculation tools.
+Contact
+GitHub: @sevrandev
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+© 2026 SEVRAN
